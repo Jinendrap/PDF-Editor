@@ -32,7 +32,7 @@ function edRender(){
   E.ov.forEach(o=>{if(o.k==='text'&&o.cv){const c=document.createElement('div');c.className='cvr';
     Object.assign(c.style,{left:o.cv[0]*Z+'px',top:o.cv[1]*Z+'px',width:o.cv[2]*Z+'px',height:o.cv[3]*Z+'px',background:o.cv[4]});L.appendChild(c)}});
   E.ov.forEach(o=>{
-    const d=document.createElement('div');d.dataset.id=o.id;d.className='ov '+({text:'txt',img:'im',link:'lk'})[o.k]+(E.sel===o.id?' sel':'');
+    const d=document.createElement('div');d.dataset.id=o.id;d.className='ov '+({text:'txt',img:'oi',link:'lk'})[o.k]+(E.sel===o.id?' sel':'');
     if(o.k==='text'){
       d.innerHTML='<div class="tx" contenteditable="true" spellcheck="false"></div><span class="mv" contenteditable="false">✥</span>';
       const t=d.querySelector('.tx');t.textContent=o.t;

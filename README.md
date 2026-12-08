@@ -4,6 +4,35 @@ An offline PDF editor that runs in your browser. Nothing is uploaded.
 
 **To start:** unzip the folder and open `index.html` in Chrome, Edge, Firefox or Safari. Keep the folder together, because the page loads files from `js/`, `css/`, `vendor/` and `fonts/`.
 
+## Screenshots
+
+**Start screen.** Drop PDFs here or choose them.
+![Start screen](docs/screenshots/01-empty.png)
+
+**Workspace.** Every page in one scrollable list. Click a page to select it; a ✂ marker (orange) shows where the PDF will be split.
+![Workspace](docs/screenshots/02-workspace.png)
+
+**Download menu.** One click downloads everything; the ▾ menu has selected pages, split at markers, single pages, and password protection.
+![Download menu](docs/screenshots/03-download-menu.png)
+
+**Split.** Name each part before saving, as one ZIP or as separate files.
+![Split dialog](docs/screenshots/04-split.png)
+
+**Tools.** Each tool opens a short options box (shown: Watermark). With pages selected, it can apply to just those pages.
+![Tool dialog](docs/screenshots/05-tool-dialog.png)
+
+**Page editor.** Retype existing text, add text, signatures, images and links.
+![Page editor](docs/screenshots/06-editor.png)
+
+**Result.** The edits appear in the page preview right away.
+![Edited page](docs/screenshots/07-edited-result.png)
+
+**Collapsed sidebar, dark mode.**
+![Collapsed sidebar in dark mode](docs/screenshots/08-collapsed-dark.png)
+
+**On a phone.**
+<img src="docs/screenshots/09-mobile.png" width="300" alt="Phone layout">
+
 ## What it does
 
 | Task | How |
@@ -47,6 +76,7 @@ js/editor.js      page editor
 js/main.js        buttons, menus, shortcuts, theme
 vendor/           pdf-lib (@cantoo fork), fontkit, PDF.js, JSZip
 fonts/            Inter
+docs/screenshots/ images used in this README
 ```
 
 ## Limits

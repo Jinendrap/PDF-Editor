@@ -26,7 +26,6 @@ async function paintOv(cx,ov,s){
       cx.fillStyle=o.c;cx.font=(o.i?'italic ':'')+(o.b?'bold ':'')+o.sz*s+'px '+famOf(o.f);cx.textBaseline='alphabetic';
       o.t.split('\n').forEach((ln,k)=>cx.fillText(ln,o.x*s,(o.y+.94*o.sz+k*1.2*o.sz)*s));
     }else if(o.k==='img')cx.drawImage(await loadImg(o.d),o.x*s,o.y*s,o.w*s,o.h*s);
-    else{cx.fillStyle='rgba(45,131,167,.2)';cx.fillRect(o.x*s,o.y*s,o.w*s,o.h*s)}
   }
 }
 async function drawOv(doc,pg,ov){
